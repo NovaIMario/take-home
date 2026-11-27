@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Take-Home</title>
+<meta name="description" content="UK take-home pay for 2026/27: income tax (including Scotland), National Insurance, student loans and pensions. Compare job offers, work out internship tax and refunds, and see what a pay rise is worth.">
+<meta name="theme-color" content="#11161d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232a78d6'/%3E%3Ctext x='32' y='45' font-family='Arial' font-size='36' font-weight='700' text-anchor='middle' fill='white'%3E%C2%A3%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script>
+  try { const th = localStorage.getItem("take-home:theme"); if (th === "light" || th === "dark") document.documentElement.dataset.theme = th; } catch {}
+</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#pay"><span class="logo" aria-hidden="true">£</span>Take-Home</a>
+  <nav id="tabs" aria-label="Sections">
+    <a href="#pay" data-i18n="nav.pay">Take-home pay</a>
+    <a href="#compare" data-i18n="nav.compare">Compare offers</a>
+    <a href="#intern" data-i18n="nav.intern">Internship tax</a>
+    <a href="#rates" data-i18n="nav.rates">Tax rates</a>
+  </nav>
+  <div class="tools">
+    <button type="button" id="langBtn" class="tool" lang="zh-CN">中文</button>
+    <button type="button" id="themeBtn" class="tool" data-i18n-label="theme" aria-label="Switch light or dark theme">◐</button>
+  </div>
+</header>
+<main>
+  <section id="pay" class="view"></section>
+  <section id="compare" class="view" hidden></section>
+  <section id="intern" class="view" hidden></section>
+  <section id="rates" class="view" hidden></section>
+  <noscript><p>Take-Home needs JavaScript.</p></noscript>
+</main>
+<footer>
+  <p><span data-i18n="foot">Estimates for the 2026/27 UK tax year from GOV.UK's published rates. Not financial advice. Nothing you type leaves your browser.</span>
+  <a href="https://github.com/NovaIMario/take-home" data-i18n="foot.source">Source code</a></p>
+</footer>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
